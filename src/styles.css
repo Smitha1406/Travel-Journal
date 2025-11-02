@@ -1,0 +1,122 @@
+:root{
+  --coral:#f15b5b;
+  --muted:#f6f7f8;
+  --card-bg: #ffffff;
+  --text:#222;
+  --muted-text:#6b6b6b;
+  --accent:#ff6b6b;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: #f2f6f8;
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* top bar */
+.topbar{
+  background: var(--coral);
+  padding: 18px 0;
+  border-radius: 12px 12px 0 0;
+  box-shadow: 0 2px 0 rgba(0,0,0,0.02);
+}
+.topbar-inner{
+  max-width:720px;
+  margin:0 auto;
+  padding:0 20px;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:white;
+  font-weight:600;
+  font-family: Montserrat, Inter, sans-serif;
+  font-size:18px;
+}
+.logo-icon{ font-size:20px; }
+
+/* container */
+.container{
+  max-width:720px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* card */
+.card{
+  display:flex;
+  gap:20px;
+  padding:18px 6px;
+  border-bottom: 1px solid #eee;
+  align-items:flex-start;
+}
+.card:last-child{ border-bottom: none; }
+
+.card-img{
+  width:128px;
+  height:128px;
+  object-fit:cover;
+  border-radius:8px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+}
+
+/* content */
+.card-content{
+  flex:1;
+}
+.card-meta{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  color:var(--muted-text);
+  margin-bottom:6px;
+}
+.pin{ font-size:14px }
+.maps{
+  margin-left:auto;
+  font-size:12px;
+  color:#9aa5b1;
+  text-decoration:none;
+}
+.maps:hover{text-decoration:underline}
+
+.title{
+  margin:0;
+  font-weight:700;
+  font-size:22px;
+  font-family: Montserrat, sans-serif;
+  color:#1e2b33;
+}
+
+.dates{
+  margin:6px 0;
+  color:var(--muted-text);
+  font-size:13px;
+  font-weight:600;
+}
+
+.desc{
+  margin:0;
+  color:#47525a;
+  font-size:14px;
+  line-height:1.4;
+}
+
+/* responsive */
+@media (max-width:520px){
+  .card{ flex-direction:row; gap:12px }
+  .card-img{ width:90px; height:90px }
+  .title{ font-size:18px }
+  .container{ margin:14px; padding:14px }
+}
